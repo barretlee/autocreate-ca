@@ -1,4 +1,4 @@
-mkdir /root/ca/intermediate;
+mkdir -p /root/ca/intermediate;
 cp cnf/intermediate-ca /root/ca/intermediate/openssl.cnf
 cd /root/ca/intermediate;
 mkdir certs crl csr newcerts private;
